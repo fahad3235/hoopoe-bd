@@ -1,0 +1,26 @@
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;background:#f7efe3;color:#2b1d12;line-height:1.55}
+.wrap{max-width:880px;margin:0 auto;padding:0 16px}
+header{background:linear-gradient(135deg,#8a4b1f,#c97b3d 55%,#e8b06a);color:#fff;padding:28px 0 20px}
+h1{margin:0;font-size:clamp(26px,5vw,40px)}h1 span{font-size:.55em;opacity:.92}
+#sub{max-width:640px;margin:8px 0 14px}
+button{background:#8a4b1f;color:#fff;border:0;border-radius:10px;padding:9px 16px;cursor:pointer;font:inherit}
+button:hover{background:#6f3a16}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #1f6f5b;outline-offset:2px}
+#lang{background:#fff;color:#8a4b1f;font-weight:700}
+#tabs{display:flex;flex-wrap:wrap;gap:8px;padding-top:16px;padding-bottom:4px}
+#tabs button{background:#fff;color:#8a4b1f;border:1px solid #d9bd97}
+#tabs button.on{background:#8a4b1f;color:#fff}
+main{padding:14px 16px 8px}
+.card{background:#fff;border:1px solid #e5d3b5;border-left:6px solid #c97b3d;border-radius:14px;padding:16px 18px;margin:0 0 14px;box-shadow:0 2px 8px rgba(90,50,10,.06)}
+.card.target{border-left-color:#1f6f5b;background:#f2f8f4}
+h2{margin:4px 0 6px;font-size:20px}.sci{font-style:italic;color:#7a5a36;margin:0 0 6px}
+.src{color:#7a5a36;font-size:.9em}.tag{background:#f3e2c7;border-radius:999px;padding:2px 10px;font-size:.85em;font-weight:700}
+.bar{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}.bar input{flex:1;min-width:200px}
+input,select{font:inherit;padding:9px 12px;border:1px solid #cbb28a;border-radius:10px;background:#fff;color:inherit;width:100%;margin:4px 0 12px}
+.bar input,.bar select{width:auto;margin:0}
+label{display:block;font-weight:600}.opt{font-weight:400}.opt input{width:auto}
+fieldset{border:1px solid #e5d3b5;border-radius:12px;margin:0 0 12px}
+.row{display:flex;flex-wrap:wrap;gap:8px}.pick{background:#f3e2c7;color:#6f3a16}.pick:hover{background:#e8cf9f}
+.err{color:#b3261e;min-height:1.2em}.del{background:#fff;color:#b3261e;border:1px solid #e0a49f}
+.file{display:inline-block;background:#f3e2c7;border-radius:10px;padding:9px 16px;cursor:pointer}.file input{display:none}
+footer{color:#7a5a36;font-size:.9em;padding-bottom:28px}
+@media(max-width:480px){.card{padding:14px}button{padding:9px 12px}}
